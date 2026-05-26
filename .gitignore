@@ -1,0 +1,39 @@
+## .NET Core ##
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+*.staticwebassets.endpoints.json
+
+## IDE ##
+.vs/
+.idea/
+.vscode/
+.claude/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## NuGet ##
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+nuget.exe
+
+## Test Results ##
+TestResults/
+*.trx
+*.coverage
+
+## Other ##
+*.swp
+*.bak
+*.tmp
+*.cache
+appsettings.Local.json
+launchSettings.json
